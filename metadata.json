@@ -1,0 +1,8 @@
+{
+  "name": "Vigilant - Stolen Vehicle Management System",
+  "description": "A comprehensive platform for citizens to report stolen vehicles and for the police to manage recoveries using AI matching and real-time tracking.",
+  "requestFramePermissions": [
+    "camera",
+    "geolocation"
+  ]
+}
